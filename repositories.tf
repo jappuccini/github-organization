@@ -97,3 +97,22 @@ resource "github_repository" "java-exams" {
   topics                 = ["exams", "java", "google-java-format"]
   vulnerability_alerts   = false
 }
+
+resource "github_repository" "japp" {
+  name                   = "japp"
+  description            = "The exercise checkout CLI represented as code. Everything as Code ❤️"
+  visibility             = "public"
+  has_issues             = true
+  has_projects           = false
+  has_wiki               = false
+  allow_merge_commit     = false
+  allow_squash_merge     = true
+  allow_rebase_merge     = false
+  allow_auto_merge       = true
+  allow_update_branch    = true
+  delete_branch_on_merge = true
+  has_downloads          = false
+  gitignore_template     = "Go"
+  topics                 = ["cli", "tui", "go", "charm", "java"]
+  vulnerability_alerts   = true
+}
